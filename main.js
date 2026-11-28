@@ -1,0 +1,2 @@
+(function(){var t=document.querySelector(".nav-toggle"),m=document.getElementById("mainmenu");if(!t||!m){return;}
+t.addEventListener("click",function(){var o=m.classList.toggle("open");t.setAttribute("aria-expanded",o?"true":"false");});})();
